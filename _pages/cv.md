@@ -9,16 +9,6 @@ redirect_from:
 
 {% include base_path %}
 
-Education
-======
-* **M.S. in Computer Science**  
-<img src="/images/UTEP_logo.png" alt="University of Texas at El Paso" width="25" style="vertical-align:middle; margin-right:6px;">&nbsp;**University of Texas at El Paso**, Texas, United States  
-  **December 2025**
-
-* **B.S. in Computer Engineering**  
-<img src="/images/hongik_university_logo.png" alt="Hongik University" width="25" style="vertical-align:middle; margin-right:6px;">&nbsp;**Hongik University**, Seoul, South Korea  
-  **Feburary 2016**
-
 Work experience
 ======
 
@@ -30,7 +20,7 @@ Work experience
 
 - **Machine Learning Research Collaborator**  
   <img src="/images/UTEP_logo.png" alt="University of Texas at El Paso" width="25" style="vertical-align:middle; margin-right:6px;">&nbsp;**University of Texas at El Paso** | Texas, United States  
-  *01/2024 – Present* 
+  *01/2024 – 08/2026* 
   - Applied machine learning methods to counselor education and mental health research, contributing to **2 peer-reviewed publications**, **1 manuscript under review**, and **1 manuscript in preparation**.  
   - Contributed to studies on AI/ML literacy in counselor education and training.  
 
@@ -88,6 +78,18 @@ Work experience
   <img src="/images/USAG_Yongsan.jpg" alt="USAG-Yongsan" width="25" style="vertical-align:middle; margin-right:6px;">&nbsp;**Information Management Office, HHC, U.S. Army Garrison Yongsan** | Seoul, South Korea  
   *03/2011 – 12/2012*  
   - Served as an Information Technology Specialist (MOS: 25B) at the Information Management Office (IMO), managing U.S. Army Systems in USAG-Yongsan, South Korea, and led a team of 8 soldiers as a Squad Leader. 
+
+  
+Education
+======
+* **M.S. in Computer Science**  
+<img src="/images/UTEP_logo.png" alt="University of Texas at El Paso" width="25" style="vertical-align:middle; margin-right:6px;">&nbsp;**University of Texas at El Paso**, Texas, United States  
+  **December 2025**
+
+* **B.S. in Computer Engineering**  
+<img src="/images/hongik_university_logo.png" alt="Hongik University" width="25" style="vertical-align:middle; margin-right:6px;">&nbsp;**Hongik University**, Seoul, South Korea  
+  **Feburary 2016**
+
   
 Technical Skills
 ======
