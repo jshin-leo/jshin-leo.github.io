@@ -1,13 +1,13 @@
 ---
 title: "Enhancing Counselor Education through AI Chatbots: A Mixed-Methods Study"
-excerpt: "Counselor Education Research Project, September-November 2025"
+excerpt: "Journal of Counseling & Development, September-November 2025"
 collection: portfolio  
 org_group: "Research Collaboration"  
 ---
 
 ### Enhancing Counselor Education through AI Chatbots: A Mixed-Methods Study  
 
-**Organization:** Counselor Education Research Collaboration  
+**Organization:** The University of Texas at El Paso (UTEP) / Journal of Counseling & Development   
 **Role:** Research Contributor (Qualitative Analysis)    
 **Project Period:** September–November 2025    
 
