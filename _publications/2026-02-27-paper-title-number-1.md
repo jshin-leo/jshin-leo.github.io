@@ -1,11 +1,11 @@
----
-title: "Enhancing Counselor Education through AI Chatbots: A Mixed-Methods Study"
+---  
+title: "Enhancing Counselor Education with Artificial Intelligence Chatbots: Attitudes toward Artificial Intelligence and Counseling Skill Self-Efficacy"
 collection: publications
-permalink: /publication/2025-11-10-ai-chatbot-counselor-education
-authors: "Han, E., Hsu, P., & Shin, J."
-year: 2025
+permalink: /publication/2026-07-16-ai-chatbots-counselor-education
+authors: "Han, E., Hsu, P.-L., & Shin, J."
+venue: "Journal of Counseling & Development"
+year: 2026
 category: manuscripts
-citation: "Manuscript submitted November 10, 2025."
----
-
-**Contribution:** Conducted qualitative coding and organized thematic results for manuscript development.
+citation: "Han, E., Hsu, P.-L., & Shin, J. (2026). Enhancing Counselor Education with Artificial Intelligence Chatbots: Attitudes toward Artificial Intelligence and Counseling Skill Self-Efficacy. Journal of Counseling & Development."  
+paperurl: ""
+---  
