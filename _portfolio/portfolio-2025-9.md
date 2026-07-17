@@ -19,5 +19,8 @@ Contributed to a mixed-methods research project examining how artificial intelli
 - Synthesized qualitative findings to support the interpretation of student experiences with AI chatbot tools.  
 - Assisted with structuring thematic results for manuscript development and integration with quantitative findings.  
 
-**Publication Status**  
-- Manuscript submitted: November 10, 2025  
+**Publication**
+Published in *Journal of Counseling & Development* (2026).
+
+**Recommended Citation**  
+Han, E., Hsu, P.-L., & Shin, J. (2026). *Enhancing Counselor Education with Artificial Intelligence Chatbots: Attitudes toward Artificial Intelligence and Counseling Skill Self-Efficacy*. *Journal of Counseling & Development*.
