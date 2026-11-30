@@ -1,0 +1,28 @@
+---
+title: "Communities of Practice at Syracuse University"
+excerpt: "Leading and supporting AI-focused communities of practice, Syracuse University ITS, 2026-Present"  
+collection: portfolio
+org_group: "Syracuse University"
+---
+
+### Communities of Practice at Syracuse University
+
+**Organization:** Information Technology Services (ITS), Syracuse University  
+**Role:** Lead (ITS Claude CoP); Program Support (Data and AI CoP, EAS CoP)  
+**Project Period:** October 2026 - Present
+
+**Overview**  
+Lead and support communities of practice (CoPs) at Syracuse University that bring people together around AI and shared enterprise systems. Each community meets monthly.
+
+**ITS Claude Community of Practice** (Lead, October 2026 - Present)  
+A monthly forum where ITS staff share what they are learning about Claude and how to use it in their work.
+
+**Data and AI Community of Practice** (Support, October 2026 - Present)  
+A monthly forum where SU faculty, staff, and students learn together and help shape how AI is used responsibly on campus.
+
+**EAS Community of Practice** (Support, October 2026 - Present)  
+A monthly forum where Enterprise Application Systems staff and stakeholders plan together, because our systems share data and one change can affect many teams.
+
+**Key Contributions**
+- Lead the monthly ITS Claude CoP sessions.
+- Provide coordination and administrative support for the Data and AI CoP and the EAS CoP.
