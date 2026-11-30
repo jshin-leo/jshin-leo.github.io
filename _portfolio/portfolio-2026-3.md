@@ -25,4 +25,6 @@ A monthly forum where Enterprise Application Systems staff and stakeholders plan
 
 **Key Contributions**
 - Lead the monthly ITS Claude CoP sessions.
-- Provide coordination and administrative support for the Data and AI CoP and the EAS CoP.
+- Provide coordination and administrative support for the Data and AI CoP and the EAS CoP. 
+- Developed an automated dashboard that summarizes trends in AI-related help requests, giving the Data and AI CoP a clearer view of what the campus community needs. 
+- Built an automated agenda builder that gathers service tickets and prepares the EAS CoP's monthly agenda, reducing manual preparation time. 
