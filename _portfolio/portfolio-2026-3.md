@@ -1,6 +1,6 @@
 ---
 title: "Communities of Practice at Syracuse University"
-excerpt: "Leading and supporting AI-focused communities of practice, Syracuse University ITS, 2026-Present"  
+excerpt: "Leading and supporting communities of practice in AI and enterprise systems as part of IT Governance, Syracuse University ITS, 2026-Present"  
 collection: portfolio
 org_group: "Syracuse University"
 ---
