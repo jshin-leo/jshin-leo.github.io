@@ -9,7 +9,7 @@ redirect_from:
 
 Welcome! 
 ======
-I am **Jihoon Shin**, an enterprise IT systems professional with a strong background in artificial intelligence, full-stack development, and data-driven solutions. I currently work in **Enterprise Application Systems (EAS)** at **Information Technology Services (ITS), Syracuse University**, where my main focus is **AI enablement and governance** across the university.  
+I am **Jihoon Shin**, an enterprise IT systems professional with a strong background in artificial intelligence, full-stack development, and data-driven solutions. I currently work in **Enterprise Application Systems (EAS)** at **Information Technology Services (ITS), Syracuse University**, where my main focus is **AI enablement and IT governance** across the university.  
 
 At **Syracuse University**, I help teams bring AI tools into their workflows in practical, responsible ways. I also build **AI agents**, including a Q&A chatbot that helps students and families with financial aid questions. I'm also involved in three Communities of Practice (CoP). I lead the **ITS Claude Community of Practice**, where ITS staff share what they're learning about Claude. I also support the **Data and AI Community of Practice**, where SU faculty, staff, and students learn together and help shape how AI is used responsibly on campus. The third is the **EAS Community of Practice**, where EAS staff and stakeholders review significant requests and projects together before work begins.
 
