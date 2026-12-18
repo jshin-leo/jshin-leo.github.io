@@ -13,7 +13,7 @@ Work experience
 ======
 
 - **Project Specialist**  
-  <img src="/images/Syracuse_logo.png" alt="Syracuse University" width="25" style="vertical-align:middle; margin-right:6px;">&nbsp;**Information Technology Services (ITS), Syracuse University** | Syracuse, New York, United States  
+  <img src="/images/Syracuse_logo.png" alt="Syracuse University" width="25" style="vertical-align:middle; margin-right:6px;">&nbsp;**Information Technology Services (ITS), Syracuse University** | New York, United States  
   *08/2026 – Present*  
   - Supporting technology initiatives and project within Syracuse University Information Technology Services.
   - Collaborating with university stakeholders to advance technology solutions that support teaching, learning, research, and administrative operations.
