@@ -15,8 +15,8 @@ Work experience
 - **Project Specialist**  
   <img src="/images/Syracuse_logo.png" alt="Syracuse University" width="25" style="vertical-align:middle; margin-right:6px;">&nbsp;**Information Technology Services (ITS), Syracuse University** | New York, United States  
   *08/2026 – Present*  
-  - Supporting technology initiatives and project within Syracuse University Information Technology Services.
-  - Collaborating with university stakeholders to advance technology solutions that support teaching, learning, research, and administrative operations.
+  - Support responsible AI adoption by helping university teams integrate AI tools into their workflows and developing AI agents to address institutional needs, including a financial aid Q&A chatbot for students and families.  
+  - Contribute to IT Governance by leading the ITS Claude Community of Practice and supporting the Data and AI and Enterprise Application Systems (EAS) Communities of Practice, promoting knowledge sharing, responsible AI adoption, and cross-functional coordination of technology initiatives.  
 
 - **Machine Learning Research Collaborator**  
   <img src="/images/UTEP_logo.png" alt="University of Texas at El Paso" width="25" style="vertical-align:middle; margin-right:6px;">&nbsp;**University of Texas at El Paso** | Texas, United States  
@@ -110,6 +110,19 @@ Presentations
     {% include archive-single-talk-cv.html  %}
   {% endfor %}</ul>
   
+Professional Certifications  
+======
+- **IBM IT Project Manager Professional Certificate**, IBM  
+  *03/2026*  
+  <a href="https://coursera.org/share/bd5aa8b2f7be1e7105b6ae257256cdd7" target="_blank" rel="noopener noreferrer">Credential</a>    
+
+- **IBM Project Manager Professional Certificate**, IBM  
+  *03/2026*  
+  <a href="https://coursera.org/share/06cbc6330ba2feee73474c18ecf0d03c" target="_blank" rel="noopener noreferrer">Credential</a>    
+  
+- **Engineer Information Processing**, National Technical Qualification, South Korea  
+  *10/2015*  
+
 Awards & Fellowships  
 ======
 - **Graduate School Travel Grant**, University of Texas at El Paso  
@@ -123,16 +136,3 @@ Awards & Fellowships
 
 - **The Army Commendation Medal, Certificate of Appreciation**, The United States Army  
   *12/2012*  
-
-Professional Certifications  
-======
-- **IBM IT Project Manager Professional Certificate**, IBM  
-  *03/2026*  
-  <a href="https://coursera.org/share/bd5aa8b2f7be1e7105b6ae257256cdd7" target="_blank" rel="noopener noreferrer">Credential</a>    
-
-- **IBM Project Manager Professional Certificate**, IBM  
-  *03/2026*  
-  <a href="https://coursera.org/share/06cbc6330ba2feee73474c18ecf0d03c" target="_blank" rel="noopener noreferrer">Credential</a>    
-  
-- **Engineer Information Processing**, National Technical Qualification, South Korea  
-  *10/2015*  
